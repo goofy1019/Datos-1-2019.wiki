@@ -53,6 +53,3 @@ Microsoft VISIO
 Lucid Chart
 
 IBM Rational Software Architect
-
-***
-### 09-08-2019
