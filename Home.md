@@ -1,0 +1,1 @@
+Bienvenido al wiki de Datos-1-2019! En esta página se podrán encontrar las bitácoras y la materia vista en cada clase del curso de CE: Algoritmos y Estructuras de datos 1 del segundo semestre del 2019.
