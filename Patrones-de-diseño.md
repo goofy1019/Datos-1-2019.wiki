@@ -3,6 +3,8 @@
 ***
 ### 16-08-2019
 
+Al principio de la clase se realizó el primer quiz del curso.
+
 A través de patrones de logran resolver los problemas.
 
 Patrón: Regularidad discernible en el mundo de algo que haya hecho una persona y la capacidad de identificarlo.
