@@ -14,7 +14,7 @@
 
 * [Diseño orientado a objetos](https://github.com/goofy1019/Datos-1-2019/wiki/Dise%C3%B1o-orientado-a-objetos)
 
-* Patrones de diseño
+* [Patrones de diseño](https://github.com/goofy1019/Datos-1-2019/wiki/Patrones-de-dise%C3%B1o)
 
 **Estructuras de datos lineales**
 
