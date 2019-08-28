@@ -31,7 +31,7 @@ Una vez identificadas las hay que explicar como se relacionan las clases y hay c
 
 \*Siempre tener definido la multiplicidad
 
-Asociación:
+### Asociación:
 
 Composición vs agregación en UML (ambos son tipos de relaciones de asociación):
 
@@ -40,7 +40,7 @@ En ambas hay un contenedor y un contenido.
 - Agregación: Si el contenedor deja de existir los contenidos siguen existiendo, relación débil.
 - Composición: Si el contenedor deja de existir, los contenidos desaparecen, relación fuerte.
 
-Generalización:
+### Generalización:
 
 ![](https://i.imgur.com/nhiuZcA.png)
 
