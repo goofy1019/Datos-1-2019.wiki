@@ -49,7 +49,7 @@ En ambas hay un contenedor y un contenido.
 
 Generalización:
 
-![Ejemplo](https://imgur.com/a/6mYuPts)
+![](https://i.imgur.com/nhiuZcA.png)
 
 
 
