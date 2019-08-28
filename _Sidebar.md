@@ -12,6 +12,8 @@
 
 * Diagramas de clase
 
+* Diseño orientado a objetos
+
 * Patrones de diseño
 
 **Estructuras de datos lineales**
