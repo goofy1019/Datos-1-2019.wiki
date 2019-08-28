@@ -1,0 +1,1 @@
+https://github.com/goofy1019/Datos-1-2019/wiki/Patrones-de-dise%C3%B1o
