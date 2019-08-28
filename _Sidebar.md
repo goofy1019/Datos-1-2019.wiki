@@ -10,7 +10,7 @@
 
 **Diagramas de clase y patrones de diseño**
 
-* Diagramas de clase
+* [Diagramas de clase](https://github.com/goofy1019/Datos-1-2019/wiki/Diagramas-de-clase)
 
 * Diseño orientado a objetos
 
