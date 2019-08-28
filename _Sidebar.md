@@ -6,6 +6,8 @@
 
 * [Introducción](https://github.com/goofy1019/Datos-1-2019/wiki/24-7-2019)
 
+* [Programación orientada a objetos](https://github.com/goofy1019/Datos-1-2019/wiki/P.O.O)
+
 **Diagramas de clase y patrones de diseño**
 
 * Diagramas de clase
