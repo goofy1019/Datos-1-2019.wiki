@@ -4,6 +4,8 @@
 
 **Introducción a P.O.O**
 
+* [Introducción](https://github.com/goofy1019/Datos-1-2019/wiki/24-7-2019)
+
 **Diagramas de clase y patrones de diseño**
 
 * Diagramas de clase
