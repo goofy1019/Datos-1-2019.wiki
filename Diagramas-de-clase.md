@@ -27,14 +27,7 @@ Un diagrama de clases es una implementación de UML. Al diagrama de clases se le
 
 Una vez identificadas las hay que explicar como se relacionan las clases y hay cinco tipos se relaciones:
 
-1.
-1. Asociación:
-2. Dependencia: …………….\&gt;
-3.
-3.Generalización (herencia):
-4.
-4.Realización:
-5. Uso: ……\&lt;\&lt;…\&gt;\&gt;……….\&gt;
+![](https://i.imgur.com/2qHJ6jh.png)
 
 \*Siempre tener definido la multiplicidad
 
