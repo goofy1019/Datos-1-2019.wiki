@@ -28,4 +28,8 @@ Estructura de datos dinámica:
 
 El nodo de una lista contiene el data y otro campo que contiene la referencia a otro nodo. El ultimo nodo referencia a &quot;null&quot;. Hay más de una manera de implementar una lista enlazada.
 
-** **
+En las siguientes imágenes se puede observar el código utilizado para crear nodos de la lista y modificarla: 
+
+![Nodo:](https://i.imgur.com/yXG5mRL.png)
+
+![Lista enlazada](https://i.imgur.com/WctZZgE.png)
