@@ -2,7 +2,7 @@
 
 * [Home](https://github.com/goofy1019/Datos-1-2019/wiki)
 
-**Introducción a P.O.O**
+**Introducción a P.O.O.**
 
 * [Introducción (24-07-2019)](https://github.com/goofy1019/Datos-1-2019/wiki/24-7-2019)
 
