@@ -14,7 +14,7 @@ Se puede acceder a una posición directamente ya que tiene índices. Limitacione
 
 Es un arreglo bidimensional (un arreglo de arreglos)
 
-\&lt;int [][] nums = new int [5][4];\&gt; (5 filas, 4 columnas).
+int [][] nums = new int [5][4]; (5 filas, 4 columnas).
 
 **Listas enlazadas:**
 
