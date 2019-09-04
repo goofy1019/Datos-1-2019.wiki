@@ -33,3 +33,10 @@ En las siguientes imágenes se puede observar el código utilizado para crear no
 ![Nodo:](https://i.imgur.com/yXG5mRL.png)
 
 ![Lista enlazada](https://i.imgur.com/WctZZgE.png)
+
+***
+### 30-08-2019
+
+Se realizó el tercer quiz del curso. Luego de ello, se vieron el resto de listas, en donde se hizo una actividad dinámica en donde antes de ver el código, en parejas, se trataba de hacer un código, y mi duo se acercó bastante al código, se puede ver la materia vista en la siguiente imagen:
+
+![](https://i.imgur.com/QiZvxBu.png)
