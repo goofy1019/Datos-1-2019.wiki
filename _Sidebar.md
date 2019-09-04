@@ -20,7 +20,7 @@
 
 * [Arreglos (23-08-2019)](https://github.com/goofy1019/Datos-1-2019/wiki/Estructuras-de-datos-lineales)
 
-* [Arreglos, Matrices y Listas Enlazadas (28-08-2019)](https://github.com/goofy1019/Datos-1-2019/wiki/Arreglos,-Matrices,-Listas-Enlazadas)
+* [Arreglos, Matrices y Listas Enlazadas (28/30-08-2019)](https://github.com/goofy1019/Datos-1-2019/wiki/Arreglos,-Matrices,-Listas-Enlazadas)
 
 **Estructuras de datos jerárquicos**
 
